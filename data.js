@@ -1,4 +1,4 @@
-/* 자동 생성 데이터 — SchaleDB(schaledb.com) 한국 서버 기준. 출시 학생 271명. */
+/* 자동 생성 데이터 — SchaleDB(schaledb.com) 한국 서버 기준. 출시 학생 273명. */
 const STUDENTS = [
   {
     "id": 10000,
@@ -14271,5 +14271,107 @@ const STUDENTS = [
       "조각작 가능예정, 뽑기 불가(숙련증서 상점)"
     ],
     "rating": "♥♥♥♥♥"
+  },
+  {
+    "id": 10149,
+    "name": "코코로",
+    "school": "Odyssey",
+    "rarity": 3,
+    "atk": "mystic",
+    "atkLabel": "신비",
+    "armor": "특수장갑",
+    "role": "서포터",
+    "position": "중열",
+    "squad": "스트라이커",
+    "img": "https://schaledb.com/images/student/collection/10149.webp",
+    "icon": "https://schaledb.com/images/student/icon/10149.webp",
+    "ex": {
+      "name": "다이브, 스타트!",
+      "desc": "자신을 제외한 아군 1인에게 주는 EnhanceExDamageRate 36.4% → 69.2% 가산(15초간) (대상이 '다시 수면으로!'의 효과 보유 시 '다시 수면으로!'의 효과 해제)/ 상태가 되어 '다시 수면으로!'로 스킬 변경",
+      "cost": 2
+    },
+    "normal": {
+      "name": "수중 브리칭",
+      "desc": "일반 공격 10회마다 적 1인에게 공격력 138% → 263% 대미지/ 13% → 24.7% 감소(25초간)"
+    },
+    "passive": {
+      "name": "다이버의 본능",
+      "desc": "ATK 14% → 26.6% 증가"
+    },
+    "sub": {
+      "name": "호흡 통제",
+      "desc": "최대 HP 13.4% → 25.5% 증가, EnhanceBasicsDamageRate 16.8% → 31.9% 가산/ 을 보유하지 않은 딜러 아군에게 EX스킬 사용 시 대상에게 부여 및 해당 EX스킬의 효과 지속시간을 3배로 증가(이미 이 부여된 다른 아군의 은 모두 해제)/ 상태에서 자신이 가하는 모든 대미지를 EX 대미지 타입으로 변경하고 주는 EnhanceExDamageRate 16.8% → 31.9% 가산"
+    },
+    "order": [
+      "EX",
+      "서브",
+      "기본",
+      "강화"
+    ],
+    "note": "버프/디버프 효율 — EX 우선, 활용도 따라 일반·패시브 M",
+    "rec": {
+      "ex": "5",
+      "normal": "M",
+      "passive": "M",
+      "sub": "M"
+    },
+    "limited": false,
+    "dist": false,
+    "isNew": true,
+    "tip": "상시 모집 ★3 — 픽업 기간에 효율적으로 노릴 수 있어요. 무돌로도 활용 가능, 여유되면 풀돌(전용무기·성장) 추천.",
+    "tips": [
+      "전무 2 버프 지속 시간 증가"
+    ],
+    "rating": "♥♥♥♥♡"
+  },
+  {
+    "id": 10150,
+    "name": "코토네",
+    "school": "Odyssey",
+    "rarity": 3,
+    "atk": "explosion",
+    "atkLabel": "폭발",
+    "armor": "특수장갑",
+    "role": "탱커",
+    "position": "전열",
+    "squad": "스트라이커",
+    "img": "https://schaledb.com/images/student/collection/10150.webp",
+    "icon": "https://schaledb.com/images/student/icon/10150.webp",
+    "ex": {
+      "name": "수중용 플레셰트 장전",
+      "desc": "치유력 107% → 195% 회복/ 즉시 재장전/ 이 공격력 120% 대미지를 주도록 변경(재장전 1회까지)",
+      "cost": 2
+    },
+    "normal": {
+      "name": "심해의 길잡이",
+      "desc": "35초마다 자신을 제외한 아군 3인에게 주는 EnhanceExDamageRate 8.3% → 15.7% 가산(28초간)"
+    },
+    "passive": {
+      "name": "범고래의 강인함",
+      "desc": "최대 HP 14% → 26.6% 증가"
+    },
+    "sub": {
+      "name": "리바이어던",
+      "desc": "공격 시 30% 확률로 6.5% → 12.3% 감소(19초간)(쿨타임 6초)/ EX 스킬로 이 변경된 상태에서 일반 공격 1회 마다 치유력 21.6% → 34.5% 회복"
+    },
+    "order": [
+      "EX",
+      "서브",
+      "기본",
+      "강화"
+    ],
+    "note": "생존이 핵심 — 강화 패시브(생존/방어)를 우선, 그 다음 EX",
+    "rec": {
+      "ex": "5",
+      "normal": "M",
+      "passive": "7",
+      "sub": "M"
+    },
+    "limited": false,
+    "dist": false,
+    "isNew": true,
+    "tip": "상시 모집 ★3 — 픽업 기간에 효율적으로 노릴 수 있어요. 무돌로도 활용 가능, 여유되면 풀돌(전용무기·성장) 추천.",
+    "tips": [],
+    "rating": "♥♥♡"
   }
 ];
